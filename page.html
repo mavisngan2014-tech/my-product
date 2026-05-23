@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mavis Ngan Personal Card</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f4f5f6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .profile-card {
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            padding: 24px;
+            width: 280px;
+            text-align: center;
+            border: 1px solid #eaeaea;
+        }
+        .avatar-container {
+            position: relative;
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 16px;
+        }
+        .avatar {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            background: #e2e8f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 28px;
+            color: #4a5568;
+            font-weight: bold;
+        }
+        .status-dot {
+            position: absolute;
+            bottom: 2px;
+            right: 2px;
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            border: 2px solid #ffffff;
+        }
+        .status-dot.online {
+            background-color: #10b981;
+        }
+        .name {
+            font-size: 20px;
+            font-weight: 600;
+            color: #1a202c;
+            margin: 0 0 4px 0;
+        }
+        .status-text {
+            font-size: 13px;
+            color: #10b981;
+            margin: 0 0 16px 0;
+            font-weight: 500;
+        }
+        .stats {
+            border-top: 1px solid #edf2f7;
+            padding-top: 12px;
+        }
+        .stats-count {
+            font-size: 18px;
+            font-weight: 700;
+            color: #2d3748;
+        }
+        .stats-label {
+            font-size: 12px;
+            color: #718096;
+            margin-top: 2px;
+        }
+        .btn-buy {
+            display: block;
+            width: 100%;
+            margin-top: 16px;
+            padding: 12px 16px;
+            font-size: 15px;
+            font-weight: 600;
+            color: #ffffff;
+            background-color: #e53e3e;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+        .btn-buy:hover {
+            background-color: #c53030;
+        }
+        .btn-buy:active {
+            background-color: #9b2c2c;
+        }
+        .btn-green {
+            display: block;
+            width: 100%;
+            margin-top: 8px;
+            padding: 12px 16px;
+            font-size: 15px;
+            font-weight: 600;
+            color: #ffffff;
+            background-color: #10b981;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+        .btn-green:hover {
+            background-color: #059669;
+        }
+        .btn-green:active {
+            background-color: #047857;
+        }
+    </style>
+</head>
+<body>
+
+<div class="profile-card">
+    <div class="avatar-container">
+        <div class="avatar">M</div>
+        <div class="status-dot online"></div>
+    </div>
+    <h2 class="name">Mavis Ngan</h2>
+    <p class="status-text">在線中</p>
+    <div class="stats">
+        <div class="stats-count">200</div>
+        <div class="stats-label">追蹤人數</div>
+    </div>
+    <button type="button" class="btn-buy">立即購買</button>
+    <button type="button" class="btn-green">追蹤</button>
+</div>
+
+</body>
+</html>
